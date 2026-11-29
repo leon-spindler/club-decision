@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:09:02Z",
+ "generated": "2026-11-29T14:11:27Z",
  "events": [
   {
    "id": "2552572",
@@ -3657,8 +3657,8 @@
    "url": "https://ra.co/events/2556083",
    "interested": 185,
    "genres": [
-    "Balearic",
-    "Experimental"
+    "Experimental",
+    "Balearic"
    ],
    "image": "https://images.ra.co/c3dc5e7510a0d1219855cc07ab4ab2f5f5b79405.jpg",
    "artistCount": 0,
@@ -6568,6 +6568,24 @@
    ]
   },
   {
+   "id": "2531838",
+   "day": "2026-10-16",
+   "title": "Electro & Techno Sounds Friday",
+   "start": "2026-10-16T22:00:00.000",
+   "end": "2026-10-17T06:00:00.000",
+   "venue": "Soda Club",
+   "url": "https://ra.co/events/2531838",
+   "interested": 0,
+   "genres": [
+    "Techno",
+    "Electro"
+   ],
+   "image": "https://images.ra.co/170616e2945db1ba5193265ce91c337053653973.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
    "id": "2551407",
    "day": "2026-10-16",
    "title": "'IN THE ÄIR TONIGHT' Die 80er-Party by DJ WhamPee",
@@ -6678,24 +6696,6 @@
    "interested": 0,
    "genres": [],
    "image": "https://images.ra.co/ade12aae909d42ae2b6ea0e7a434205d51243440.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
-   "id": "2531838",
-   "day": "2026-10-16",
-   "title": "Electro & Techno Sounds Friday",
-   "start": "2026-10-16T22:00:00.000",
-   "end": "2026-10-17T06:00:00.000",
-   "venue": "Soda Club",
-   "url": "https://ra.co/events/2531838",
-   "interested": 0,
-   "genres": [
-    "Techno",
-    "Electro"
-   ],
-   "image": "https://images.ra.co/170616e2945db1ba5193265ce91c337053653973.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -7724,8 +7724,8 @@
    "url": "https://ra.co/events/2556083",
    "interested": 185,
    "genres": [
-    "Balearic",
-    "Experimental"
+    "Experimental",
+    "Balearic"
    ],
    "image": "https://images.ra.co/c3dc5e7510a0d1219855cc07ab4ab2f5f5b79405.jpg",
    "artistCount": 0,
@@ -9498,6 +9498,78 @@
    ]
   },
   {
+   "id": "2531287",
+   "day": "2026-10-17",
+   "title": "Partyservice presents BASSSSERVICE",
+   "start": "2026-10-17T23:00:00.000",
+   "end": "2026-10-18T08:00:00.000",
+   "venue": "TBA - Location via Telegram Group",
+   "url": "https://ra.co/events/2531287",
+   "interested": 26,
+   "genres": [
+    "Breakbeat",
+    "Bass"
+   ],
+   "image": "https://images.ra.co/ea3b2d8b07a38ba742e31d813ee226d4beff53c5.jpg",
+   "artistCount": 4,
+   "allArtists": [
+    "Punani",
+    "Arif",
+    "Bibi D'ragostino",
+    "arthaus"
+   ],
+   "top": [
+    {
+     "name": "Punani",
+     "ra_id": "122990",
+     "soundcloud": "https://soundcloud.com/punanipunani",
+     "sc_id": 2539269,
+     "followers": 2666,
+     "set": {
+      "id": 647462961,
+      "title": "Punani @ Räuberinnenhöhle - Fusion 2019",
+      "url": "https://soundcloud.com/punanipunani/punani-rauberinnenhohle-fusion-2019",
+      "minutes": 131,
+      "plays": 14971,
+      "uploader": "Punani",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "arthaus",
+     "ra_id": "113647",
+     "soundcloud": "https://soundcloud.com/1ahaus",
+     "sc_id": 41406715,
+     "followers": 103,
+     "set": {
+      "id": 1042321135,
+      "title": "homeshake",
+      "url": "https://soundcloud.com/1ahaus/homeshake",
+      "minutes": 54,
+      "plays": 198,
+      "uploader": "arthaus",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Bibi D'ragostino",
+     "ra_id": "113650",
+     "soundcloud": "https://soundcloud.com/blanca-hass",
+     "sc_id": 898977248,
+     "followers": 81,
+     "set": {
+      "id": 1596621069,
+      "title": "C13.11 - Bibi D'ragostino",
+      "url": "https://soundcloud.com/kollektiv_c13/c1311-bibi-dragostino",
+      "minutes": 87,
+      "plays": 498,
+      "uploader": "Kollektiv C13",
+      "source": "search"
+     }
+    }
+   ]
+  },
+  {
    "id": "2540580",
    "day": "2026-10-17",
    "title": "FEMQUENCY FLINTA* DJ-Workshop + Showcase",
@@ -9580,78 +9652,6 @@
    "artistCount": 0,
    "allArtists": [],
    "top": []
-  },
-  {
-   "id": "2531287",
-   "day": "2026-10-17",
-   "title": "Partyservice presents BASSSSERVICE",
-   "start": "2026-10-17T23:00:00.000",
-   "end": "2026-10-18T08:00:00.000",
-   "venue": "TBA - Location via Telegram Group",
-   "url": "https://ra.co/events/2531287",
-   "interested": 26,
-   "genres": [
-    "Breakbeat",
-    "Bass"
-   ],
-   "image": "https://images.ra.co/ea3b2d8b07a38ba742e31d813ee226d4beff53c5.jpg",
-   "artistCount": 4,
-   "allArtists": [
-    "Punani",
-    "Arif",
-    "Bibi D'ragostino",
-    "arthaus"
-   ],
-   "top": [
-    {
-     "name": "Punani",
-     "ra_id": "122990",
-     "soundcloud": "https://soundcloud.com/punanipunani",
-     "sc_id": 2539269,
-     "followers": 2666,
-     "set": {
-      "id": 647462961,
-      "title": "Punani @ Räuberinnenhöhle - Fusion 2019",
-      "url": "https://soundcloud.com/punanipunani/punani-rauberinnenhohle-fusion-2019",
-      "minutes": 131,
-      "plays": 14971,
-      "uploader": "Punani",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "arthaus",
-     "ra_id": "113647",
-     "soundcloud": "https://soundcloud.com/1ahaus",
-     "sc_id": 41406715,
-     "followers": 103,
-     "set": {
-      "id": 1042321135,
-      "title": "homeshake",
-      "url": "https://soundcloud.com/1ahaus/homeshake",
-      "minutes": 54,
-      "plays": 198,
-      "uploader": "arthaus",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Bibi D'ragostino",
-     "ra_id": "113650",
-     "soundcloud": "https://soundcloud.com/blanca-hass",
-     "sc_id": 898977248,
-     "followers": 81,
-     "set": {
-      "id": 1596621069,
-      "title": "C13.11 - Bibi D'ragostino",
-      "url": "https://soundcloud.com/kollektiv_c13/c1311-bibi-dragostino",
-      "minutes": 87,
-      "plays": 498,
-      "uploader": "Kollektiv C13",
-      "source": "search"
-     }
-    }
-   ]
   },
   {
    "id": "2540515",
@@ -11052,6 +11052,24 @@
    ]
   },
   {
+   "id": "2531846",
+   "day": "2026-10-17",
+   "title": "Electro & Techno Sounds Saturday",
+   "start": "2026-10-17T22:00:00.000",
+   "end": "2026-10-18T06:00:00.000",
+   "venue": "Soda Club",
+   "url": "https://ra.co/events/2531846",
+   "interested": 2,
+   "genres": [
+    "Techno",
+    "Electro"
+   ],
+   "image": "https://images.ra.co/af9bd3a5805476e1b685acec20af27e0269b8ae1.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
    "id": "2553307",
    "day": "2026-10-17",
    "title": "Saturday Session: Avec Plaisir (residency finale)",
@@ -11113,24 +11131,6 @@
    "interested": 2,
    "genres": [],
    "image": "https://images.ra.co/5c9cab34f62339c5605aecbd7313012a02b48ad6.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
-   "id": "2531846",
-   "day": "2026-10-17",
-   "title": "Electro & Techno Sounds Saturday",
-   "start": "2026-10-17T22:00:00.000",
-   "end": "2026-10-18T06:00:00.000",
-   "venue": "Soda Club",
-   "url": "https://ra.co/events/2531846",
-   "interested": 2,
-   "genres": [
-    "Techno",
-    "Electro"
-   ],
-   "image": "https://images.ra.co/af9bd3a5805476e1b685acec20af27e0269b8ae1.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
