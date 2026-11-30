@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:11:27Z",
+ "generated": "2026-11-30T16:51:08Z",
  "events": [
   {
    "id": "2552572",
@@ -1534,8 +1534,8 @@
    "url": "https://ra.co/events/2552693",
    "interested": 20,
    "genres": [
-    "Afrobeat",
-    "Dub"
+    "Dub",
+    "Afrobeat"
    ],
    "image": "https://images.ra.co/0e835783eeb29ab59ff6abdca7b5e6b2945a45ec.jpg",
    "artistCount": 0,
@@ -1834,8 +1834,8 @@
    "url": "https://ra.co/events/2555628",
    "interested": 6,
    "genres": [
-    "Afrobeat",
-    "Jazz"
+    "Jazz",
+    "Afrobeat"
    ],
    "image": "https://images.ra.co/4276f5cf7f064db947de82bff9269efba46e82f8.png",
    "artistCount": 0,
@@ -5658,11 +5658,12 @@
     "Minimal Techno"
    ],
    "image": "https://images.ra.co/2c09cd4035939b8180a05eb1774e05944fcbf61f.jpg",
-   "artistCount": 4,
+   "artistCount": 5,
    "allArtists": [
     "Yapacc",
     "Pakkadej",
     "Miss Kitchen",
+    "Perpetua Band",
     "Jean Frais"
    ],
    "top": [
@@ -5699,20 +5700,12 @@
      }
     },
     {
-     "name": "Pakkadej",
-     "ra_id": "26020",
-     "soundcloud": "https://soundcloud.com/pakkadej",
-     "sc_id": 1129337,
-     "followers": 187,
-     "set": {
-      "id": 293144285,
-      "title": "Pakkadej @ Nachbeben",
-      "url": "https://soundcloud.com/nachbeben/pakkadej-nachbeben",
-      "minutes": 64,
-      "plays": 110,
-      "uploader": "NACHBEBEN",
-      "source": "search"
-     }
+     "name": "Perpetua Band",
+     "ra_id": "192647",
+     "soundcloud": "https://soundcloud.com/perpetua_band",
+     "sc_id": 63313552,
+     "followers": 583,
+     "set": null
     }
    ]
   },

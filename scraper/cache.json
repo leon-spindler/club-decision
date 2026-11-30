@@ -8439,5 +8439,13 @@
   "soundcloud": "https://soundcloud.com/the_ezay",
   "sc_id": 254598484,
   "followers": 24
- }
+ },
+ "192647": {
+  "name": "Perpetua Band",
+  "ra_id": "192647",
+  "soundcloud": "https://soundcloud.com/perpetua_band",
+  "sc_id": 63313552,
+  "followers": 583
+ },
+ "set:192647": null
 }
