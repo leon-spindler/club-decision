@@ -8447,5 +8447,28 @@
   "sc_id": 63313552,
   "followers": 583
  },
- "set:192647": null
+ "set:192647": null,
+ "192540": {
+  "name": "Gebr\u00fcder Luftdruck",
+  "ra_id": "192540",
+  "soundcloud": "https://soundcloud.com/gebrueder-luftdruck",
+  "sc_id": 1772692527,
+  "followers": 6
+ },
+ "192164": {
+  "name": "idcrisis",
+  "ra_id": "192164",
+  "soundcloud": "https://soundcloud.com/idcri-sis",
+  "sc_id": 1564401525,
+  "followers": 17
+ },
+ "set:192164": {
+  "id": 2185045571,
+  "title": "wednesday latin ukg ghetto groove",
+  "url": "https://soundcloud.com/idcri-sis/wednesday-latin-uk-groove",
+  "minutes": 50,
+  "plays": 114,
+  "uploader": "idcrisis",
+  "source": "profile"
+ }
 }
