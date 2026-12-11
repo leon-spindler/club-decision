@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:49:00Z",
+ "generated": "2026-12-11T21:55:14Z",
  "events": [
   {
    "id": "2552572",
@@ -4878,60 +4878,6 @@
    "top": []
   },
   {
-   "id": "2539145",
-   "day": "2026-10-16",
-   "title": "BEATE HAT SEHNSUCHT",
-   "start": "2026-10-16T22:00:00.000",
-   "end": "2026-10-17T06:00:00.000",
-   "venue": "Beate Uwe",
-   "url": "https://ra.co/events/2539145",
-   "interested": 37,
-   "genres": [
-    "Tech House",
-    "Downtempo"
-   ],
-   "image": "https://images.ra.co/c4d0b1a08fb8978886fe10879ed4d85ca9d20866.png",
-   "artistCount": 2,
-   "allArtists": [
-    "Dydaa Forne",
-    "Klyde Tribes"
-   ],
-   "top": [
-    {
-     "name": "Dydaa Forne",
-     "ra_id": "134204",
-     "soundcloud": "https://soundcloud.com/dydaa_music",
-     "sc_id": 37750698,
-     "followers": 1225,
-     "set": {
-      "id": 2075696532,
-      "title": "Dydaa Forne b2b Frau Kaufmann  @ 44 Hertz _ Kater _ Acidbogen _ 04.04.2025",
-      "url": "https://soundcloud.com/dydaa_music/dydaa-forne-b2b-frau-kaufmann-44-hertz-kater-acidbogen-04042025",
-      "minutes": 186,
-      "plays": 12808,
-      "uploader": "Dydaa Forne",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Klyde Tribes",
-     "ra_id": "147159",
-     "soundcloud": "https://soundcloud.com/klydetribes",
-     "sc_id": 806442769,
-     "followers": 89,
-     "set": {
-      "id": 1419317152,
-      "title": "Julian's Surprise - Klyde Tribes @ Abgedreht Klub - 07.01.23",
-      "url": "https://soundcloud.com/klydetribes/jj1_230107",
-      "minutes": 63,
-      "plays": 187,
-      "uploader": "Klyde Tribes",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
    "id": "2542516",
    "day": "2026-10-16",
    "title": "Enter the Void #82 with Gourski, Exploid, Upzet, Ed Shepherd, Enjean, Crashkitt, MJ Stylisch",
@@ -5001,6 +4947,60 @@
       "minutes": 100,
       "plays": 22681,
       "uploader": "DJ Upzet",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2539145",
+   "day": "2026-10-16",
+   "title": "BEATE HAT SEHNSUCHT",
+   "start": "2026-10-16T22:00:00.000",
+   "end": "2026-10-17T06:00:00.000",
+   "venue": "Beate Uwe",
+   "url": "https://ra.co/events/2539145",
+   "interested": 37,
+   "genres": [
+    "Tech House",
+    "Downtempo"
+   ],
+   "image": "https://images.ra.co/c4d0b1a08fb8978886fe10879ed4d85ca9d20866.png",
+   "artistCount": 2,
+   "allArtists": [
+    "Dydaa Forne",
+    "Klyde Tribes"
+   ],
+   "top": [
+    {
+     "name": "Dydaa Forne",
+     "ra_id": "134204",
+     "soundcloud": "https://soundcloud.com/dydaa_music",
+     "sc_id": 37750698,
+     "followers": 1225,
+     "set": {
+      "id": 2075696532,
+      "title": "Dydaa Forne b2b Frau Kaufmann  @ 44 Hertz _ Kater _ Acidbogen _ 04.04.2025",
+      "url": "https://soundcloud.com/dydaa_music/dydaa-forne-b2b-frau-kaufmann-44-hertz-kater-acidbogen-04042025",
+      "minutes": 186,
+      "plays": 12808,
+      "uploader": "Dydaa Forne",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Klyde Tribes",
+     "ra_id": "147159",
+     "soundcloud": "https://soundcloud.com/klydetribes",
+     "sc_id": 806442769,
+     "followers": 89,
+     "set": {
+      "id": 1419317152,
+      "title": "Julian's Surprise - Klyde Tribes @ Abgedreht Klub - 07.01.23",
+      "url": "https://soundcloud.com/klydetribes/jj1_230107",
+      "minutes": 63,
+      "plays": 187,
+      "uploader": "Klyde Tribes",
       "source": "profile"
      }
     }
