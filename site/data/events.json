@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:38:12Z",
+ "generated": "2026-12-23T12:14:59Z",
  "events": [
   {
    "id": "2552572",
@@ -630,6 +630,21 @@
    "top": []
   },
   {
+   "id": "2554636",
+   "day": "2026-10-14",
+   "title": "Sound Quiz Night",
+   "start": "2026-10-14T19:30:00.000",
+   "end": "2026-10-14T22:30:00.000",
+   "venue": "Pastiche",
+   "url": "https://ra.co/events/2554636",
+   "interested": 1,
+   "genres": [],
+   "image": "https://images.ra.co/be30cfc323d0a41b749278b0e4cb60d619a84f0b.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
    "id": "2538776",
    "day": "2026-10-14",
    "title": "MissVergnügen presents FRAUKE 400 - live",
@@ -664,39 +679,6 @@
    ]
   },
   {
-   "id": "2554636",
-   "day": "2026-10-14",
-   "title": "Sound Quiz Night",
-   "start": "2026-10-14T19:30:00.000",
-   "end": "2026-10-14T22:30:00.000",
-   "venue": "Pastiche",
-   "url": "https://ra.co/events/2554636",
-   "interested": 1,
-   "genres": [],
-   "image": "https://images.ra.co/be30cfc323d0a41b749278b0e4cb60d619a84f0b.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
-   "id": "2494300",
-   "day": "2026-10-14",
-   "title": "Music Lounge mit Moe Jaksch Duo",
-   "start": "2026-10-14T19:00:00.000",
-   "end": "2026-10-14T22:00:00.000",
-   "venue": "Spielbank Berlin am Potsdamer Platz",
-   "url": "https://ra.co/events/2494300",
-   "interested": 0,
-   "genres": [
-    "Jazz",
-    "Pop"
-   ],
-   "image": "https://images.ra.co/2c3313646f4b97b80a8d830c33493af4d7ea8a32.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
    "id": "2559828",
    "day": "2026-10-14",
    "title": "The Alonetimes - Premiere, Guest performance",
@@ -728,6 +710,24 @@
     "Downtempo"
    ],
    "image": "https://images.ra.co/aab9188dc0db8120a3b8cb2bf78d8e250f404cdd.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
+   "id": "2494300",
+   "day": "2026-10-14",
+   "title": "Music Lounge mit Moe Jaksch Duo",
+   "start": "2026-10-14T19:00:00.000",
+   "end": "2026-10-14T22:00:00.000",
+   "venue": "Spielbank Berlin am Potsdamer Platz",
+   "url": "https://ra.co/events/2494300",
+   "interested": 0,
+   "genres": [
+    "Jazz",
+    "Pop"
+   ],
+   "image": "https://images.ra.co/2c3313646f4b97b80a8d830c33493af4d7ea8a32.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -1381,42 +1381,6 @@
    ]
   },
   {
-   "id": "2539593",
-   "day": "2026-10-15",
-   "title": "Festival of Lights in Concert",
-   "start": "2026-10-15T21:30:00.000",
-   "end": "2026-10-15T23:30:00.000",
-   "venue": "Berliner Dom",
-   "url": "https://ra.co/events/2539593",
-   "interested": 26,
-   "genres": [
-    "Electro"
-   ],
-   "image": "https://images.ra.co/eb2a2dcf237b5c1932a98d8b7b53a66f7b0f4c37.png",
-   "artistCount": 1,
-   "allArtists": [
-    "Anja Schneider"
-   ],
-   "top": [
-    {
-     "name": "Anja Schneider",
-     "ra_id": "751",
-     "soundcloud": "https://soundcloud.com/anjaschneider",
-     "sc_id": 58432,
-     "followers": 80413,
-     "set": {
-      "id": 255730784,
-      "title": "Anja Schneider @ The Bow, Buenos Aires - 20.2.16",
-      "url": "https://soundcloud.com/anjaschneider/anja-schneider-the-bow-buenos-aires-20216",
-      "minutes": 146,
-      "plays": 186996,
-      "uploader": "Anja Schneider",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
    "id": "2552949",
    "day": "2026-10-15",
    "title": "Tausend Electronica: Butterhands",
@@ -1447,6 +1411,42 @@
       "minutes": 55,
       "plays": 94,
       "uploader": "Butterhands",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2539593",
+   "day": "2026-10-15",
+   "title": "Festival of Lights in Concert",
+   "start": "2026-10-15T21:30:00.000",
+   "end": "2026-10-15T23:30:00.000",
+   "venue": "Berliner Dom",
+   "url": "https://ra.co/events/2539593",
+   "interested": 26,
+   "genres": [
+    "Electro"
+   ],
+   "image": "https://images.ra.co/eb2a2dcf237b5c1932a98d8b7b53a66f7b0f4c37.png",
+   "artistCount": 1,
+   "allArtists": [
+    "Anja Schneider"
+   ],
+   "top": [
+    {
+     "name": "Anja Schneider",
+     "ra_id": "751",
+     "soundcloud": "https://soundcloud.com/anjaschneider",
+     "sc_id": 58432,
+     "followers": 80413,
+     "set": {
+      "id": 255730784,
+      "title": "Anja Schneider @ The Bow, Buenos Aires - 20.2.16",
+      "url": "https://soundcloud.com/anjaschneider/anja-schneider-the-bow-buenos-aires-20216",
+      "minutes": 146,
+      "plays": 186996,
+      "uploader": "Anja Schneider",
       "source": "profile"
      }
     }
@@ -1772,59 +1772,6 @@
    ]
   },
   {
-   "id": "2541972",
-   "day": "2026-10-15",
-   "title": "Sssmile Afterhour",
-   "start": "2026-10-15T06:00:00.000",
-   "end": "2026-10-15T13:00:00.000",
-   "venue": "Prisma",
-   "url": "https://ra.co/events/2541972",
-   "interested": 6,
-   "genres": [
-    "Techno"
-   ],
-   "image": "https://images.ra.co/d33204a7a97db6478a58918235fb3f8fc56cc34f.png",
-   "artistCount": 2,
-   "allArtists": [
-    "maniaclina",
-    "Agustin Mendez"
-   ],
-   "top": [
-    {
-     "name": "maniaclina",
-     "ra_id": "116717",
-     "soundcloud": "https://soundcloud.com/maniaclina",
-     "sc_id": 1174670833,
-     "followers": 1320,
-     "set": {
-      "id": 2095112112,
-      "title": "Symbiotikka - KitKat Berlin- DJ maniaclina - May 2025",
-      "url": "https://soundcloud.com/maniaclina/symbiotikka-kitkat-dj-maniaclina-mai-2025",
-      "minutes": 148,
-      "plays": 4423,
-      "uploader": "maniaclina",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Agustin Mendez",
-     "ra_id": "181077",
-     "soundcloud": "https://soundcloud.com/agustin-mendez-14",
-     "sc_id": 116167170,
-     "followers": 18,
-     "set": {
-      "id": 2362639904,
-      "title": "Techno Vol 1.",
-      "url": "https://soundcloud.com/agustin-mendez-14/techno",
-      "minutes": 60,
-      "plays": 86,
-      "uploader": "Agustin Mendez",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
    "id": "2555628",
    "day": "2026-10-15",
    "title": "The Berlin Afrobeat Company, Santrofi",
@@ -1975,6 +1922,95 @@
    ]
   },
   {
+   "id": "2541972",
+   "day": "2026-10-15",
+   "title": "Sssmile Afterhour",
+   "start": "2026-10-15T06:00:00.000",
+   "end": "2026-10-15T13:00:00.000",
+   "venue": "Prisma",
+   "url": "https://ra.co/events/2541972",
+   "interested": 6,
+   "genres": [
+    "Techno"
+   ],
+   "image": "https://images.ra.co/d33204a7a97db6478a58918235fb3f8fc56cc34f.png",
+   "artistCount": 2,
+   "allArtists": [
+    "maniaclina",
+    "Agustin Mendez"
+   ],
+   "top": [
+    {
+     "name": "maniaclina",
+     "ra_id": "116717",
+     "soundcloud": "https://soundcloud.com/maniaclina",
+     "sc_id": 1174670833,
+     "followers": 1320,
+     "set": {
+      "id": 2095112112,
+      "title": "Symbiotikka - KitKat Berlin- DJ maniaclina - May 2025",
+      "url": "https://soundcloud.com/maniaclina/symbiotikka-kitkat-dj-maniaclina-mai-2025",
+      "minutes": 148,
+      "plays": 4423,
+      "uploader": "maniaclina",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Agustin Mendez",
+     "ra_id": "181077",
+     "soundcloud": "https://soundcloud.com/agustin-mendez-14",
+     "sc_id": 116167170,
+     "followers": 18,
+     "set": {
+      "id": 2362639904,
+      "title": "Techno Vol 1.",
+      "url": "https://soundcloud.com/agustin-mendez-14/techno",
+      "minutes": 60,
+      "plays": 86,
+      "uploader": "Agustin Mendez",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2557353",
+   "day": "2026-10-15",
+   "title": "HOUSE EDUCATION #08",
+   "start": "2026-10-15T18:00:00.000",
+   "end": "2026-10-15T23:59:00.000",
+   "venue": "Fitzroy",
+   "url": "https://ra.co/events/2557353",
+   "interested": 5,
+   "genres": [
+    "House"
+   ],
+   "image": "https://images.ra.co/1fe59ede89afec8f6663e1fc77b73509423bdde9.png",
+   "artistCount": 1,
+   "allArtists": [
+    "Chris Rey"
+   ],
+   "top": [
+    {
+     "name": "Chris Rey",
+     "ra_id": "180940",
+     "soundcloud": "https://soundcloud.com/chriselrey1999",
+     "sc_id": 522957249,
+     "followers": 178,
+     "set": {
+      "id": 2240782301,
+      "title": "Studio Fifty-More Sessions Vol. 1 (1 Hr. of Nu-Disco, Italo Disco, & Disco-House)",
+      "url": "https://soundcloud.com/chriselrey1999/studio-fifty-more-sessions-vol-1",
+      "minutes": 63,
+      "plays": 184,
+      "uploader": "Chris Rey",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
    "id": "2544094",
    "day": "2026-10-15",
    "title": "'SHADES OF HOUSE: Celebrate with Pyrame & You're Next Records!'",
@@ -2062,42 +2098,6 @@
    "artistCount": 0,
    "allArtists": [],
    "top": []
-  },
-  {
-   "id": "2557353",
-   "day": "2026-10-15",
-   "title": "HOUSE EDUCATION #08",
-   "start": "2026-10-15T18:00:00.000",
-   "end": "2026-10-15T23:59:00.000",
-   "venue": "Fitzroy",
-   "url": "https://ra.co/events/2557353",
-   "interested": 5,
-   "genres": [
-    "House"
-   ],
-   "image": "https://images.ra.co/1fe59ede89afec8f6663e1fc77b73509423bdde9.png",
-   "artistCount": 1,
-   "allArtists": [
-    "Chris Rey"
-   ],
-   "top": [
-    {
-     "name": "Chris Rey",
-     "ra_id": "180940",
-     "soundcloud": "https://soundcloud.com/chriselrey1999",
-     "sc_id": 522957249,
-     "followers": 178,
-     "set": {
-      "id": 2240782301,
-      "title": "Studio Fifty-More Sessions Vol. 1 (1 Hr. of Nu-Disco, Italo Disco, & Disco-House)",
-      "url": "https://soundcloud.com/chriselrey1999/studio-fifty-more-sessions-vol-1",
-      "minutes": 63,
-      "plays": 184,
-      "uploader": "Chris Rey",
-      "source": "profile"
-     }
-    }
-   ]
   },
   {
    "id": "2554540",
@@ -5241,57 +5241,6 @@
    ]
   },
   {
-   "id": "2544908",
-   "day": "2026-10-16",
-   "title": "90mil presents: KULKU & MONOSUM",
-   "start": "2026-10-16T22:00:00.000",
-   "end": "2026-10-17T02:00:00.000",
-   "venue": "90mil",
-   "url": "https://ra.co/events/2544908",
-   "interested": 24,
-   "genres": [],
-   "image": "https://images.ra.co/19f12a704ecb1d4491b1b586a7b9958a71565146.png",
-   "artistCount": 2,
-   "allArtists": [
-    "MONOSUM",
-    "Miri Malek"
-   ],
-   "top": [
-    {
-     "name": "Miri Malek",
-     "ra_id": "116407",
-     "soundcloud": "https://soundcloud.com/mirimalek",
-     "sc_id": 13075058,
-     "followers": 470,
-     "set": {
-      "id": 2096129670,
-      "title": "Live at OHM for Awkwardly Social",
-      "url": "https://soundcloud.com/mirimalek/live-at-ohm-for-awkwardly-social",
-      "minutes": 112,
-      "plays": 512,
-      "uploader": "Miri Malek",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "MONOSUM",
-     "ra_id": "189136",
-     "soundcloud": "https://soundcloud.com/monosum",
-     "sc_id": 5061538,
-     "followers": 23,
-     "set": {
-      "id": 16336165,
-      "title": "Monosum Live at life Festival June 2007",
-      "url": "https://soundcloud.com/monosum/monosum-live-at-life-festival",
-      "minutes": 60,
-      "plays": 143,
-      "uploader": "Monosum",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
    "id": "2556833",
    "day": "2026-10-16",
    "title": "Klubnacht + Afterhour",
@@ -5359,6 +5308,57 @@
       "minutes": 78,
       "plays": 9410,
       "uploader": "Alessia Ceruti",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2544908",
+   "day": "2026-10-16",
+   "title": "90mil presents: KULKU & MONOSUM",
+   "start": "2026-10-16T22:00:00.000",
+   "end": "2026-10-17T02:00:00.000",
+   "venue": "90mil",
+   "url": "https://ra.co/events/2544908",
+   "interested": 24,
+   "genres": [],
+   "image": "https://images.ra.co/19f12a704ecb1d4491b1b586a7b9958a71565146.png",
+   "artistCount": 2,
+   "allArtists": [
+    "MONOSUM",
+    "Miri Malek"
+   ],
+   "top": [
+    {
+     "name": "Miri Malek",
+     "ra_id": "116407",
+     "soundcloud": "https://soundcloud.com/mirimalek",
+     "sc_id": 13075058,
+     "followers": 470,
+     "set": {
+      "id": 2096129670,
+      "title": "Live at OHM for Awkwardly Social",
+      "url": "https://soundcloud.com/mirimalek/live-at-ohm-for-awkwardly-social",
+      "minutes": 112,
+      "plays": 512,
+      "uploader": "Miri Malek",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "MONOSUM",
+     "ra_id": "189136",
+     "soundcloud": "https://soundcloud.com/monosum",
+     "sc_id": 5061538,
+     "followers": 23,
+     "set": {
+      "id": 16336165,
+      "title": "Monosum Live at life Festival June 2007",
+      "url": "https://soundcloud.com/monosum/monosum-live-at-life-festival",
+      "minutes": 60,
+      "plays": 143,
+      "uploader": "Monosum",
       "source": "profile"
      }
     }
@@ -5711,6 +5711,43 @@
    ]
   },
   {
+   "id": "2561807",
+   "day": "2026-10-16",
+   "title": "Goutte x Bredouille",
+   "start": "2026-10-16T22:00:00.000",
+   "end": "2026-10-17T02:00:00.000",
+   "venue": "Bredouille",
+   "url": "https://ra.co/events/2561807",
+   "interested": 10,
+   "genres": [
+    "House",
+    "Tech House"
+   ],
+   "image": "https://images.ra.co/eca93a2ec544e80c21c94391fa44bfb606cafb2a.png",
+   "artistCount": 1,
+   "allArtists": [
+    "Goutte"
+   ],
+   "top": [
+    {
+     "name": "Goutte",
+     "ra_id": "190375",
+     "soundcloud": "https://soundcloud.com/user-780631837",
+     "sc_id": 1243657078,
+     "followers": 42,
+     "set": {
+      "id": 2231340767,
+      "title": "Podcast 002 - Groove and trance",
+      "url": "https://soundcloud.com/user-780631837/podcast-002-groove-and-trance",
+      "minutes": 60,
+      "plays": 36,
+      "uploader": "Goutte",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
    "id": "2534595",
    "day": "2026-10-16",
    "title": "Power Up",
@@ -5775,43 +5812,6 @@
       "minutes": 46,
       "plays": 134,
       "uploader": "Lancer",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
-   "id": "2561807",
-   "day": "2026-10-16",
-   "title": "Goutte x Bredouille",
-   "start": "2026-10-16T22:00:00.000",
-   "end": "2026-10-17T02:00:00.000",
-   "venue": "Bredouille",
-   "url": "https://ra.co/events/2561807",
-   "interested": 10,
-   "genres": [
-    "House",
-    "Tech House"
-   ],
-   "image": "https://images.ra.co/eca93a2ec544e80c21c94391fa44bfb606cafb2a.png",
-   "artistCount": 1,
-   "allArtists": [
-    "Goutte"
-   ],
-   "top": [
-    {
-     "name": "Goutte",
-     "ra_id": "190375",
-     "soundcloud": "https://soundcloud.com/user-780631837",
-     "sc_id": 1243657078,
-     "followers": 42,
-     "set": {
-      "id": 2231340767,
-      "title": "Podcast 002 - Groove and trance",
-      "url": "https://soundcloud.com/user-780631837/podcast-002-groove-and-trance",
-      "minutes": 60,
-      "plays": 36,
-      "uploader": "Goutte",
       "source": "profile"
      }
     }
@@ -5942,69 +5942,6 @@
    ]
   },
   {
-   "id": "2514037",
-   "day": "2026-10-16",
-   "title": "WKND X OFFLINE",
-   "start": "2026-10-16T22:00:00.000",
-   "end": "2026-10-17T06:00:00.000",
-   "venue": "Weekend",
-   "url": "https://ra.co/events/2514037",
-   "interested": 6,
-   "genres": [
-    "Techno",
-    "House"
-   ],
-   "image": "https://images.ra.co/32618e7834c6f2be70d9b723ca140f72db3a85c9.png",
-   "artistCount": 3,
-   "allArtists": [
-    "DJ PayPaul",
-    "Tiefschwarz",
-    "Tube & Berger"
-   ],
-   "top": [
-    {
-     "name": "Tube & Berger",
-     "ra_id": "7283",
-     "soundcloud": "https://soundcloud.com/tubeandberger",
-     "sc_id": 302854,
-     "followers": 161462,
-     "set": {
-      "id": 156972475,
-      "title": "Tube & Berger's Deeper Sessions Jul 2014 @SiriusXm (radioshow)",
-      "url": "https://soundcloud.com/tubeandberger/tube-bergers-deeper-sessions-jul-2014-siriusxm-radioshow-1",
-      "minutes": 61,
-      "plays": 430765,
-      "uploader": "TUBE & BERGER",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Tiefschwarz",
-     "ra_id": "277",
-     "soundcloud": "https://soundcloud.com/tiefschwarz",
-     "sc_id": 9153949,
-     "followers": 53075,
-     "set": {
-      "id": 719195167,
-      "title": "Tiefschwarz presents \" A Souvenir from Anna Ullrich\" on Ibiza Global Radio",
-      "url": "https://soundcloud.com/tiefschwarz/igr-anna-ulrichtiefschwarz-presents-a-souvenir-from-anna-ulrich-on-ibiza-global-radio",
-      "minutes": 60,
-      "plays": 45131,
-      "uploader": "Tiefschwarz",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "DJ PayPaul",
-     "ra_id": "139983",
-     "soundcloud": null,
-     "sc_id": null,
-     "followers": null,
-     "set": null
-    }
-   ]
-  },
-  {
    "id": "2548506",
    "day": "2026-10-16",
    "title": "Himmel unter Berlin Vol. III",
@@ -6079,6 +6016,69 @@
    "artistCount": 0,
    "allArtists": [],
    "top": []
+  },
+  {
+   "id": "2514037",
+   "day": "2026-10-16",
+   "title": "WKND X OFFLINE",
+   "start": "2026-10-16T22:00:00.000",
+   "end": "2026-10-17T06:00:00.000",
+   "venue": "Weekend",
+   "url": "https://ra.co/events/2514037",
+   "interested": 6,
+   "genres": [
+    "Techno",
+    "House"
+   ],
+   "image": "https://images.ra.co/32618e7834c6f2be70d9b723ca140f72db3a85c9.png",
+   "artistCount": 3,
+   "allArtists": [
+    "DJ PayPaul",
+    "Tiefschwarz",
+    "Tube & Berger"
+   ],
+   "top": [
+    {
+     "name": "Tube & Berger",
+     "ra_id": "7283",
+     "soundcloud": "https://soundcloud.com/tubeandberger",
+     "sc_id": 302854,
+     "followers": 161462,
+     "set": {
+      "id": 156972475,
+      "title": "Tube & Berger's Deeper Sessions Jul 2014 @SiriusXm (radioshow)",
+      "url": "https://soundcloud.com/tubeandberger/tube-bergers-deeper-sessions-jul-2014-siriusxm-radioshow-1",
+      "minutes": 61,
+      "plays": 430765,
+      "uploader": "TUBE & BERGER",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Tiefschwarz",
+     "ra_id": "277",
+     "soundcloud": "https://soundcloud.com/tiefschwarz",
+     "sc_id": 9153949,
+     "followers": 53075,
+     "set": {
+      "id": 719195167,
+      "title": "Tiefschwarz presents \" A Souvenir from Anna Ullrich\" on Ibiza Global Radio",
+      "url": "https://soundcloud.com/tiefschwarz/igr-anna-ulrichtiefschwarz-presents-a-souvenir-from-anna-ulrich-on-ibiza-global-radio",
+      "minutes": 60,
+      "plays": 45131,
+      "uploader": "Tiefschwarz",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "DJ PayPaul",
+     "ra_id": "139983",
+     "soundcloud": null,
+     "sc_id": null,
+     "followers": null,
+     "set": null
+    }
+   ]
   },
   {
    "id": "2557959",
@@ -6261,59 +6261,6 @@
    ]
   },
   {
-   "id": "2545164",
-   "day": "2026-10-16",
-   "title": "Urban Spree KLUBNACHT (Kim, Kyra)",
-   "start": "2026-10-16T23:59:00.000",
-   "end": "2026-10-17T06:00:00.000",
-   "venue": "Urban Spree",
-   "url": "https://ra.co/events/2545164",
-   "interested": 3,
-   "genres": [
-    "Techno"
-   ],
-   "image": "https://images.ra.co/b4aa388ce35fc94a482bd609ff0f4399690d3f54.jpg",
-   "artistCount": 2,
-   "allArtists": [
-    "Kim (FR)",
-    "Kyra [techno]"
-   ],
-   "top": [
-    {
-     "name": "Kyra [techno]",
-     "ra_id": "158985",
-     "soundcloud": "https://soundcloud.com/kyra-techno",
-     "sc_id": 55222060,
-     "followers": 543,
-     "set": {
-      "id": 1860247398,
-      "title": "Kyra @ Fusion Festival 2024 [Fer à coudre] 🚀",
-      "url": "https://soundcloud.com/kyra-techno/kyra-fusion-festival-2024-fer-a-coudre",
-      "minutes": 119,
-      "plays": 5579,
-      "uploader": "Kyra",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Kim (FR)",
-     "ra_id": "92543",
-     "soundcloud": "https://soundcloud.com/kim_dj",
-     "sc_id": 83257481,
-     "followers": 270,
-     "set": {
-      "id": 1024657729,
-      "title": "Promo mix 3",
-      "url": "https://soundcloud.com/kim_dj/promo-mix-3",
-      "minutes": 54,
-      "plays": 578,
-      "uploader": "Kim",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
    "id": "2560024",
    "day": "2026-10-16",
    "title": "WE KÜYEN x VULVAA POWER w. AP Solis,Girl from the Future, Samer Odeh, Mia b2b Gerti, FENU",
@@ -6457,6 +6404,59 @@
    ]
   },
   {
+   "id": "2545164",
+   "day": "2026-10-16",
+   "title": "Urban Spree KLUBNACHT (Kim, Kyra)",
+   "start": "2026-10-16T23:59:00.000",
+   "end": "2026-10-17T06:00:00.000",
+   "venue": "Urban Spree",
+   "url": "https://ra.co/events/2545164",
+   "interested": 3,
+   "genres": [
+    "Techno"
+   ],
+   "image": "https://images.ra.co/b4aa388ce35fc94a482bd609ff0f4399690d3f54.jpg",
+   "artistCount": 2,
+   "allArtists": [
+    "Kim (FR)",
+    "Kyra [techno]"
+   ],
+   "top": [
+    {
+     "name": "Kyra [techno]",
+     "ra_id": "158985",
+     "soundcloud": "https://soundcloud.com/kyra-techno",
+     "sc_id": 55222060,
+     "followers": 543,
+     "set": {
+      "id": 1860247398,
+      "title": "Kyra @ Fusion Festival 2024 [Fer à coudre] 🚀",
+      "url": "https://soundcloud.com/kyra-techno/kyra-fusion-festival-2024-fer-a-coudre",
+      "minutes": 119,
+      "plays": 5579,
+      "uploader": "Kyra",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Kim (FR)",
+     "ra_id": "92543",
+     "soundcloud": "https://soundcloud.com/kim_dj",
+     "sc_id": 83257481,
+     "followers": 270,
+     "set": {
+      "id": 1024657729,
+      "title": "Promo mix 3",
+      "url": "https://soundcloud.com/kim_dj/promo-mix-3",
+      "minutes": 54,
+      "plays": 578,
+      "uploader": "Kim",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
    "id": "2558593",
    "day": "2026-10-16",
    "title": "NTT Records X Rosie's Bar presents: Kantos (all night long)",
@@ -6562,39 +6562,6 @@
    ]
   },
   {
-   "id": "2492865",
-   "day": "2026-10-16",
-   "title": "Stimmen in Aspik - Die Schlager-Party",
-   "start": "2026-10-16T21:00:00.000",
-   "end": "2026-10-17T05:00:00.000",
-   "venue": "Hafenbar Berlin",
-   "url": "https://ra.co/events/2492865",
-   "interested": 0,
-   "genres": [],
-   "image": "https://images.ra.co/ade12aae909d42ae2b6ea0e7a434205d51243440.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
-   "id": "2531838",
-   "day": "2026-10-16",
-   "title": "Electro & Techno Sounds Friday",
-   "start": "2026-10-16T22:00:00.000",
-   "end": "2026-10-17T06:00:00.000",
-   "venue": "Soda Club",
-   "url": "https://ra.co/events/2531838",
-   "interested": 0,
-   "genres": [
-    "Techno",
-    "Electro"
-   ],
-   "image": "https://images.ra.co/170616e2945db1ba5193265ce91c337053653973.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
    "id": "2551407",
    "day": "2026-10-16",
    "title": "'IN THE ÄIR TONIGHT' Die 80er-Party by DJ WhamPee",
@@ -6690,6 +6657,39 @@
    "interested": 0,
    "genres": [],
    "image": "https://images.ra.co/f5c6ea7ea9b478c5b5b36630b560ed3517936cb0.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
+   "id": "2492865",
+   "day": "2026-10-16",
+   "title": "Stimmen in Aspik - Die Schlager-Party",
+   "start": "2026-10-16T21:00:00.000",
+   "end": "2026-10-17T05:00:00.000",
+   "venue": "Hafenbar Berlin",
+   "url": "https://ra.co/events/2492865",
+   "interested": 0,
+   "genres": [],
+   "image": "https://images.ra.co/ade12aae909d42ae2b6ea0e7a434205d51243440.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
+   "id": "2531838",
+   "day": "2026-10-16",
+   "title": "Electro & Techno Sounds Friday",
+   "start": "2026-10-16T22:00:00.000",
+   "end": "2026-10-17T06:00:00.000",
+   "venue": "Soda Club",
+   "url": "https://ra.co/events/2531838",
+   "interested": 0,
+   "genres": [
+    "Techno",
+    "Electro"
+   ],
+   "image": "https://images.ra.co/170616e2945db1ba5193265ce91c337053653973.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -8770,78 +8770,6 @@
    ]
   },
   {
-   "id": "2546683",
-   "day": "2026-10-17",
-   "title": "WUP TAKE OVER: Club Suave, Deepmore, Mati Amoretti, VALENCE",
-   "start": "2026-10-17T23:00:00.000",
-   "end": "2026-10-18T06:00:00.000",
-   "venue": "Bulbul Berlin",
-   "url": "https://ra.co/events/2546683",
-   "interested": 44,
-   "genres": [
-    "House",
-    "Club"
-   ],
-   "image": "https://images.ra.co/656a1281ec0cae2f61b5b221db1cae90aebfb5be.png",
-   "artistCount": 4,
-   "allArtists": [
-    "Club Suave",
-    "Deepmore",
-    "Mati Amoretti",
-    "VALENCE"
-   ],
-   "top": [
-    {
-     "name": "Mati Amoretti",
-     "ra_id": "149042",
-     "soundcloud": "https://soundcloud.com/matiamoretti",
-     "sc_id": 7840960,
-     "followers": 344,
-     "set": {
-      "id": 1917199169,
-      "title": "Live at Repeat Berlin 11.09",
-      "url": "https://soundcloud.com/matiamoretti/live-at-repeat-berlin-1109",
-      "minutes": 57,
-      "plays": 276,
-      "uploader": "Mati Amoretti",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Deepmore",
-     "ra_id": "139258",
-     "soundcloud": "https://soundcloud.com/deepmoremusic",
-     "sc_id": 1279337,
-     "followers": 254,
-     "set": {
-      "id": 1631249238,
-      "title": "Deepmore - House Selection 01",
-      "url": "https://soundcloud.com/deepmoremusic/deepmore-house-selection-01",
-      "minutes": 75,
-      "plays": 269,
-      "uploader": "Deepmore",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "VALENCE",
-     "ra_id": "138145",
-     "soundcloud": "https://soundcloud.com/valenceofc",
-     "sc_id": 74203746,
-     "followers": 109,
-     "set": {
-      "id": 1465972054,
-      "title": "Valence's Mix 03",
-      "url": "https://soundcloud.com/valenceofc/valences-mix-23",
-      "minutes": 73,
-      "plays": 490,
-      "uploader": "valence",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
    "id": "2550375",
    "day": "2026-10-17",
    "title": "You Know Where You Are // Cursed invites Wobbla",
@@ -8909,6 +8837,78 @@
       "minutes": 61,
       "plays": 153,
       "uploader": "Plugin Ears",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2546683",
+   "day": "2026-10-17",
+   "title": "WUP TAKE OVER: Club Suave, Deepmore, Mati Amoretti, VALENCE",
+   "start": "2026-10-17T23:00:00.000",
+   "end": "2026-10-18T06:00:00.000",
+   "venue": "Bulbul Berlin",
+   "url": "https://ra.co/events/2546683",
+   "interested": 44,
+   "genres": [
+    "House",
+    "Club"
+   ],
+   "image": "https://images.ra.co/656a1281ec0cae2f61b5b221db1cae90aebfb5be.png",
+   "artistCount": 4,
+   "allArtists": [
+    "Club Suave",
+    "Deepmore",
+    "Mati Amoretti",
+    "VALENCE"
+   ],
+   "top": [
+    {
+     "name": "Mati Amoretti",
+     "ra_id": "149042",
+     "soundcloud": "https://soundcloud.com/matiamoretti",
+     "sc_id": 7840960,
+     "followers": 344,
+     "set": {
+      "id": 1917199169,
+      "title": "Live at Repeat Berlin 11.09",
+      "url": "https://soundcloud.com/matiamoretti/live-at-repeat-berlin-1109",
+      "minutes": 57,
+      "plays": 276,
+      "uploader": "Mati Amoretti",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Deepmore",
+     "ra_id": "139258",
+     "soundcloud": "https://soundcloud.com/deepmoremusic",
+     "sc_id": 1279337,
+     "followers": 254,
+     "set": {
+      "id": 1631249238,
+      "title": "Deepmore - House Selection 01",
+      "url": "https://soundcloud.com/deepmoremusic/deepmore-house-selection-01",
+      "minutes": 75,
+      "plays": 269,
+      "uploader": "Deepmore",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "VALENCE",
+     "ra_id": "138145",
+     "soundcloud": "https://soundcloud.com/valenceofc",
+     "sc_id": 74203746,
+     "followers": 109,
+     "set": {
+      "id": 1465972054,
+      "title": "Valence's Mix 03",
+      "url": "https://soundcloud.com/valenceofc/valences-mix-23",
+      "minutes": 73,
+      "plays": 490,
+      "uploader": "valence",
       "source": "profile"
      }
     }
@@ -9179,6 +9179,97 @@
    ]
   },
   {
+   "id": "2552838",
+   "day": "2026-10-17",
+   "title": "Tausend House: Shir Khan",
+   "start": "2026-10-17T21:00:00.000",
+   "end": "2026-10-18T03:00:00.000",
+   "venue": "Tausend",
+   "url": "https://ra.co/events/2552838",
+   "interested": 33,
+   "genres": [
+    "House",
+    "Electro"
+   ],
+   "image": "https://images.ra.co/98d4f3e0c06aa0a68433654b50383c65b4c133f4.jpg",
+   "artistCount": 1,
+   "allArtists": [
+    "Shir Khan"
+   ],
+   "top": [
+    {
+     "name": "Shir Khan",
+     "ra_id": "1026",
+     "soundcloud": "https://soundcloud.com/shirkhan",
+     "sc_id": 334,
+     "followers": 21207,
+     "set": {
+      "id": 132233074,
+      "title": "SHIR KHAN @ WATERGATE, BERLIN (24/01/2014)",
+      "url": "https://soundcloud.com/shirkhan/shir-khan-watergate-berlin-24",
+      "minutes": 179,
+      "plays": 18783,
+      "uploader": "SHIR KHAN",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2530899",
+   "day": "2026-10-17",
+   "title": "Andriy K. & Tharim Cornelisse + mu tate pres. life of mu",
+   "start": "2026-10-17T20:00:00.000",
+   "end": "2026-10-17T22:00:00.000",
+   "venue": "Silent Green",
+   "url": "https://ra.co/events/2530899",
+   "interested": 33,
+   "genres": [
+    "Ambient",
+    "Experimental"
+   ],
+   "image": "https://images.ra.co/9ed4f4e40f7c2b84cf67657c32efb4f18fae6dce.jpg",
+   "artistCount": 2,
+   "allArtists": [
+    "Andriy K.",
+    "mu tate"
+   ],
+   "top": [
+    {
+     "name": "mu tate",
+     "ra_id": "105231",
+     "soundcloud": "https://soundcloud.com/mu_tate",
+     "sc_id": 7294025,
+     "followers": 4028,
+     "set": {
+      "id": 940208770,
+      "title": "some things last a long time",
+      "url": "https://soundcloud.com/mu_tate/some-things-last-a-long-time",
+      "minutes": 98,
+      "plays": 5038,
+      "uploader": "mu tate",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Andriy K.",
+     "ra_id": "131504",
+     "soundcloud": "https://soundcloud.com/andriy_k",
+     "sc_id": 312774695,
+     "followers": 1896,
+     "set": {
+      "id": 2106645057,
+      "title": "Andriy K. live rec. Silent Green (22.5.2025)",
+      "url": "https://soundcloud.com/andriy_k/andriy-k-live-rec-silent-green",
+      "minutes": 44,
+      "plays": 1563,
+      "uploader": "Andriy K. // cusoon dj",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
    "id": "2532518",
    "day": "2026-10-17",
    "title": "GO ØFF Vol. 1 - Berlin's first phoneless rave",
@@ -9251,91 +9342,77 @@
    ]
   },
   {
-   "id": "2530899",
+   "id": "2551016",
    "day": "2026-10-17",
-   "title": "Andriy K. & Tharim Cornelisse + mu tate pres. life of mu",
-   "start": "2026-10-17T20:00:00.000",
-   "end": "2026-10-17T22:00:00.000",
-   "venue": "Silent Green",
-   "url": "https://ra.co/events/2530899",
-   "interested": 33,
+   "title": "VANTA",
+   "start": "2026-10-17T22:00:00.000",
+   "end": "2026-10-18T07:00:00.000",
+   "venue": "TBA - Telegramm: @MauerparkLoveKommando",
+   "url": "https://ra.co/events/2551016",
+   "interested": 31,
    "genres": [
-    "Ambient",
-    "Experimental"
+    "Techno"
    ],
-   "image": "https://images.ra.co/9ed4f4e40f7c2b84cf67657c32efb4f18fae6dce.jpg",
-   "artistCount": 2,
+   "image": "https://images.ra.co/495f2f30e735ba3f9f6c4c525a32f04cb500b291.jpg",
+   "artistCount": 10,
    "allArtists": [
-    "Andriy K.",
-    "mu tate"
+    "Balkhausen",
+    "Dshanna",
+    "Gray Contrast",
+    "Gretchen B",
+    "Hendrik Nitsche",
+    "HOLYHANNAH",
+    "Jan Ritter",
+    "Julez (live)",
+    "Kaltgepresst",
+    "TØMMSEN"
    ],
    "top": [
     {
-     "name": "mu tate",
-     "ra_id": "105231",
-     "soundcloud": "https://soundcloud.com/mu_tate",
-     "sc_id": 7294025,
-     "followers": 4028,
+     "name": "Gretchen B",
+     "ra_id": "93170",
+     "soundcloud": "https://soundcloud.com/djgretchenb",
+     "sc_id": 284639687,
+     "followers": 1924,
      "set": {
-      "id": 940208770,
-      "title": "some things last a long time",
-      "url": "https://soundcloud.com/mu_tate/some-things-last-a-long-time",
-      "minutes": 98,
-      "plays": 5038,
-      "uploader": "mu tate",
+      "id": 1305769720,
+      "title": "@TRIEBWERKE, FUSION FESTIVAL 2022 [EXCERPT]",
+      "url": "https://soundcloud.com/djgretchenb/live-at-triebwerke-stage-fusion-festival-2022",
+      "minutes": 30,
+      "plays": 5323,
+      "uploader": "Gretchen B (formerly Gretchen Bazooka)",
       "source": "profile"
      }
     },
     {
-     "name": "Andriy K.",
-     "ra_id": "131504",
-     "soundcloud": "https://soundcloud.com/andriy_k",
-     "sc_id": 312774695,
-     "followers": 1896,
+     "name": "Jan Ritter",
+     "ra_id": "72290",
+     "soundcloud": "https://soundcloud.com/janritterofficial",
+     "sc_id": 281818556,
+     "followers": 1819,
      "set": {
-      "id": 2106645057,
-      "title": "Andriy K. live rec. Silent Green (22.5.2025)",
-      "url": "https://soundcloud.com/andriy_k/andriy-k-live-rec-silent-green",
-      "minutes": 44,
-      "plays": 1563,
-      "uploader": "Andriy K. // cusoon dj",
+      "id": 352391723,
+      "title": "Jan Ritter - 13 Jahre MLK-Area",
+      "url": "https://soundcloud.com/janritterofficial/jan-ritter-13-jahre-mlk-area",
+      "minutes": 89,
+      "plays": 29815,
+      "uploader": "Jan Ritter",
       "source": "profile"
      }
-    }
-   ]
-  },
-  {
-   "id": "2552838",
-   "day": "2026-10-17",
-   "title": "Tausend House: Shir Khan",
-   "start": "2026-10-17T21:00:00.000",
-   "end": "2026-10-18T03:00:00.000",
-   "venue": "Tausend",
-   "url": "https://ra.co/events/2552838",
-   "interested": 33,
-   "genres": [
-    "House",
-    "Electro"
-   ],
-   "image": "https://images.ra.co/98d4f3e0c06aa0a68433654b50383c65b4c133f4.jpg",
-   "artistCount": 1,
-   "allArtists": [
-    "Shir Khan"
-   ],
-   "top": [
+    },
     {
-     "name": "Shir Khan",
-     "ra_id": "1026",
-     "soundcloud": "https://soundcloud.com/shirkhan",
-     "sc_id": 334,
-     "followers": 21207,
+     "name": "Gray Contrast",
+     "ra_id": "184497",
+     "soundcloud": "https://soundcloud.com/gray-contrast",
+     "sc_id": 499498797,
+     "followers": 1566,
      "set": {
-      "id": 132233074,
-      "title": "SHIR KHAN @ WATERGATE, BERLIN (24/01/2014)",
-      "url": "https://soundcloud.com/shirkhan/shir-khan-watergate-berlin-24",
-      "minutes": 179,
-      "plays": 18783,
-      "uploader": "SHIR KHAN",
+      "id": 1201870621,
+      "title": "Max-Koch-Passage \"Tunnel\" Liveset 19.11.21 - Gray Contrast",
+      "url": "https://soundcloud.com/gray-contrast/max-koch-passage-tunnel-liveset",
+      "minutes": 38,
+      "plays": 4711,
+      "uploader": "Gray Contrast",
       "source": "profile"
      }
     }
@@ -9432,81 +9509,19 @@
    ]
   },
   {
-   "id": "2551016",
+   "id": "2550631",
    "day": "2026-10-17",
-   "title": "VANTA",
-   "start": "2026-10-17T22:00:00.000",
+   "title": "Klappnacht x Small Great Things",
+   "start": "2026-10-17T23:00:00.000",
    "end": "2026-10-18T07:00:00.000",
-   "venue": "TBA - Telegramm: @MauerparkLoveKommando",
-   "url": "https://ra.co/events/2551016",
-   "interested": 31,
-   "genres": [
-    "Techno"
-   ],
-   "image": "https://images.ra.co/495f2f30e735ba3f9f6c4c525a32f04cb500b291.jpg",
-   "artistCount": 10,
-   "allArtists": [
-    "Balkhausen",
-    "Dshanna",
-    "Gray Contrast",
-    "Gretchen B",
-    "Hendrik Nitsche",
-    "HOLYHANNAH",
-    "Jan Ritter",
-    "Julez (live)",
-    "Kaltgepresst",
-    "TØMMSEN"
-   ],
-   "top": [
-    {
-     "name": "Gretchen B",
-     "ra_id": "93170",
-     "soundcloud": "https://soundcloud.com/djgretchenb",
-     "sc_id": 284639687,
-     "followers": 1924,
-     "set": {
-      "id": 1305769720,
-      "title": "@TRIEBWERKE, FUSION FESTIVAL 2022 [EXCERPT]",
-      "url": "https://soundcloud.com/djgretchenb/live-at-triebwerke-stage-fusion-festival-2022",
-      "minutes": 30,
-      "plays": 5323,
-      "uploader": "Gretchen B (formerly Gretchen Bazooka)",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Jan Ritter",
-     "ra_id": "72290",
-     "soundcloud": "https://soundcloud.com/janritterofficial",
-     "sc_id": 281818556,
-     "followers": 1819,
-     "set": {
-      "id": 352391723,
-      "title": "Jan Ritter - 13 Jahre MLK-Area",
-      "url": "https://soundcloud.com/janritterofficial/jan-ritter-13-jahre-mlk-area",
-      "minutes": 89,
-      "plays": 29815,
-      "uploader": "Jan Ritter",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Gray Contrast",
-     "ra_id": "184497",
-     "soundcloud": "https://soundcloud.com/gray-contrast",
-     "sc_id": 499498797,
-     "followers": 1566,
-     "set": {
-      "id": 1201870621,
-      "title": "Max-Koch-Passage \"Tunnel\" Liveset 19.11.21 - Gray Contrast",
-      "url": "https://soundcloud.com/gray-contrast/max-koch-passage-tunnel-liveset",
-      "minutes": 38,
-      "plays": 4711,
-      "uploader": "Gray Contrast",
-      "source": "profile"
-     }
-    }
-   ]
+   "venue": "Zur Klappe",
+   "url": "https://ra.co/events/2550631",
+   "interested": 26,
+   "genres": [],
+   "image": "https://images.ra.co/192e74997f61524126db963759c830df1beb65b5.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
   },
   {
    "id": "2531287",
@@ -9648,39 +9663,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "2550631",
-   "day": "2026-10-17",
-   "title": "Klappnacht x Small Great Things",
-   "start": "2026-10-17T23:00:00.000",
-   "end": "2026-10-18T07:00:00.000",
-   "venue": "Zur Klappe",
-   "url": "https://ra.co/events/2550631",
-   "interested": 26,
-   "genres": [],
-   "image": "https://images.ra.co/192e74997f61524126db963759c830df1beb65b5.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
-   "id": "2540515",
-   "day": "2026-10-17",
-   "title": "Hip Hop culture day/Hip hop Kulturtag",
-   "start": "2026-10-17T22:00:00.000",
-   "end": "2026-10-18T06:00:00.000",
-   "venue": "Humboldthain Club",
-   "url": "https://ra.co/events/2540515",
-   "interested": 24,
-   "genres": [
-    "Hip-Hop",
-    "Afro House"
-   ],
-   "image": "https://images.ra.co/05154f91fbf58b278923364210e0fea51323c31d.png",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
   },
   {
    "id": "2548488",
@@ -9893,6 +9875,24 @@
      }
     }
    ]
+  },
+  {
+   "id": "2540515",
+   "day": "2026-10-17",
+   "title": "Hip Hop culture day/Hip hop Kulturtag",
+   "start": "2026-10-17T22:00:00.000",
+   "end": "2026-10-18T06:00:00.000",
+   "venue": "Humboldthain Club",
+   "url": "https://ra.co/events/2540515",
+   "interested": 24,
+   "genres": [
+    "Hip-Hop",
+    "Afro House"
+   ],
+   "image": "https://images.ra.co/05154f91fbf58b278923364210e0fea51323c31d.png",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
   },
   {
    "id": "2550392",
@@ -10142,6 +10142,24 @@
    ]
   },
   {
+   "id": "2554199",
+   "day": "2026-10-17",
+   "title": "MA BAKER PARTY ✪ Disco RnB House ✪ €5 Off After Midnight ✪",
+   "start": "2026-10-17T21:00:00.000",
+   "end": "2026-10-18T04:00:00.000",
+   "venue": "Silverwings Club",
+   "url": "https://ra.co/events/2554199",
+   "interested": 17,
+   "genres": [
+    "Disco",
+    "Club"
+   ],
+   "image": "https://images.ra.co/03519c1b122589d494628173443e7a3ce6efebfe.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
    "id": "2541256",
    "day": "2026-10-17",
    "title": "Upstairs Basement 5 Year Anniversary",
@@ -10196,24 +10214,6 @@
    ]
   },
   {
-   "id": "2554199",
-   "day": "2026-10-17",
-   "title": "MA BAKER PARTY ✪ Disco RnB House ✪ €5 Off After Midnight ✪",
-   "start": "2026-10-17T21:00:00.000",
-   "end": "2026-10-18T04:00:00.000",
-   "venue": "Silverwings Club",
-   "url": "https://ra.co/events/2554199",
-   "interested": 17,
-   "genres": [
-    "Disco",
-    "Club"
-   ],
-   "image": "https://images.ra.co/03519c1b122589d494628173443e7a3ce6efebfe.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
    "id": "2494740",
    "day": "2026-10-17",
    "title": "friends.zone mit Jago K. & Freunde",
@@ -10242,6 +10242,24 @@
     "Afro Tech"
    ],
    "image": "https://images.ra.co/4a3b11d1010669bf28aa31e2ff1f316d5b102111.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
+   "id": "2552617",
+   "day": "2026-10-17",
+   "title": "Halloween Swap Market (FREE)",
+   "start": "2026-10-17T14:00:00.000",
+   "end": "2026-10-17T16:00:00.000",
+   "venue": "Urbayn Berlin",
+   "url": "https://ra.co/events/2552617",
+   "interested": 10,
+   "genres": [
+    "Dub",
+    "Broken Beat"
+   ],
+   "image": "https://images.ra.co/3210891b557bf1343c587ed4a41129100a6490c3.png",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -10312,150 +10330,6 @@
       "plays": 19679,
       "uploader": "Ba Dum Tish",
       "source": "search"
-     }
-    }
-   ]
-  },
-  {
-   "id": "2552617",
-   "day": "2026-10-17",
-   "title": "Halloween Swap Market (FREE)",
-   "start": "2026-10-17T14:00:00.000",
-   "end": "2026-10-17T16:00:00.000",
-   "venue": "Urbayn Berlin",
-   "url": "https://ra.co/events/2552617",
-   "interested": 10,
-   "genres": [
-    "Dub",
-    "Broken Beat"
-   ],
-   "image": "https://images.ra.co/3210891b557bf1343c587ed4a41129100a6490c3.png",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
-   "id": "2546344",
-   "day": "2026-10-17",
-   "title": "Haus of House",
-   "start": "2026-10-17T22:00:00.000",
-   "end": "2026-10-18T04:00:00.000",
-   "venue": "Promenaden Eck",
-   "url": "https://ra.co/events/2546344",
-   "interested": 9,
-   "genres": [
-    "House",
-    "Tech House"
-   ],
-   "image": "https://images.ra.co/72aac5287b49723a8938f6318d222202b198367a.jpg",
-   "artistCount": 4,
-   "allArtists": [
-    "Clarence (2)",
-    "Guido Iacovitti",
-    "Gabriele Congedo",
-    "Leniwave"
-   ],
-   "top": [
-    {
-     "name": "Gabriele Congedo",
-     "ra_id": "142277",
-     "soundcloud": "https://soundcloud.com/iamgabrielecongedo",
-     "sc_id": 708229393,
-     "followers": 869,
-     "set": {
-      "id": 1151809921,
-      "title": "Music Book Page #60 Guest Mix - Gabriele Congedo",
-      "url": "https://soundcloud.com/iamgabrielecongedo/music-book-page-60-guest-mix-gabriele-congedo",
-      "minutes": 60,
-      "plays": 406,
-      "uploader": "Gabriele Congedo",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Clarence (2)",
-     "ra_id": "158214",
-     "soundcloud": "https://soundcloud.com/clarence",
-     "sc_id": 597461,
-     "followers": 821,
-     "set": {
-      "id": 2309441834,
-      "title": "Clarence @ Bulbul 2026-04-23 (Vinyl only)",
-      "url": "https://soundcloud.com/clarence/clarence-bulbul-2026-04-23",
-      "minutes": 69,
-      "plays": 193,
-      "uploader": "Clarence",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Leniwave",
-     "ra_id": "189433",
-     "soundcloud": "https://soundcloud.com/djleniwave",
-     "sc_id": 1397687145,
-     "followers": 187,
-     "set": {
-      "id": 2248842659,
-      "title": "LeniWave – Live Festival Set",
-      "url": "https://soundcloud.com/djleniwave/leniwave-heaven-hill-dj",
-      "minutes": 32,
-      "plays": 161,
-      "uploader": "LeniWave",
-      "source": "profile"
-     }
-    }
-   ]
-  },
-  {
-   "id": "2546354",
-   "day": "2026-10-17",
-   "title": "Electric Baile (Italo Disco - Euro Disco - Hi NRG) at Eschschloraque",
-   "start": "2026-10-17T21:00:00.000",
-   "end": "2026-10-18T04:00:00.000",
-   "venue": "Eschschloraque",
-   "url": "https://ra.co/events/2546354",
-   "interested": 9,
-   "genres": [
-    "Electro",
-    "Italo Disco"
-   ],
-   "image": "https://images.ra.co/c678bdb4ac4fab7b7e00fc101a4dfe9a032112ac.jpg",
-   "artistCount": 2,
-   "allArtists": [
-    "Robot Girl",
-    "Lancer (2)"
-   ],
-   "top": [
-    {
-     "name": "Robot Girl",
-     "ra_id": "136699",
-     "soundcloud": "https://soundcloud.com/mirjana-parovic",
-     "sc_id": 12588607,
-     "followers": 529,
-     "set": {
-      "id": 2085966213,
-      "title": "Black And White",
-      "url": "https://soundcloud.com/mirjana-parovic/black-n-white",
-      "minutes": 60,
-      "plays": 1154,
-      "uploader": "Robot Girl",
-      "source": "profile"
-     }
-    },
-    {
-     "name": "Lancer (2)",
-     "ra_id": "168882",
-     "soundcloud": "https://soundcloud.com/lancer_music",
-     "sc_id": 121524447,
-     "followers": 111,
-     "set": {
-      "id": 1972130223,
-      "title": "Lancer Winter Mix",
-      "url": "https://soundcloud.com/lancer_music/winter-mix",
-      "minutes": 46,
-      "plays": 134,
-      "uploader": "Lancer",
-      "source": "profile"
      }
     }
    ]
@@ -10594,6 +10468,132 @@
       "minutes": 82,
       "plays": 114,
       "uploader": "Marcel Bortoni",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2546344",
+   "day": "2026-10-17",
+   "title": "Haus of House",
+   "start": "2026-10-17T22:00:00.000",
+   "end": "2026-10-18T04:00:00.000",
+   "venue": "Promenaden Eck",
+   "url": "https://ra.co/events/2546344",
+   "interested": 9,
+   "genres": [
+    "House",
+    "Tech House"
+   ],
+   "image": "https://images.ra.co/72aac5287b49723a8938f6318d222202b198367a.jpg",
+   "artistCount": 4,
+   "allArtists": [
+    "Clarence (2)",
+    "Guido Iacovitti",
+    "Gabriele Congedo",
+    "Leniwave"
+   ],
+   "top": [
+    {
+     "name": "Gabriele Congedo",
+     "ra_id": "142277",
+     "soundcloud": "https://soundcloud.com/iamgabrielecongedo",
+     "sc_id": 708229393,
+     "followers": 869,
+     "set": {
+      "id": 1151809921,
+      "title": "Music Book Page #60 Guest Mix - Gabriele Congedo",
+      "url": "https://soundcloud.com/iamgabrielecongedo/music-book-page-60-guest-mix-gabriele-congedo",
+      "minutes": 60,
+      "plays": 406,
+      "uploader": "Gabriele Congedo",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Clarence (2)",
+     "ra_id": "158214",
+     "soundcloud": "https://soundcloud.com/clarence",
+     "sc_id": 597461,
+     "followers": 821,
+     "set": {
+      "id": 2309441834,
+      "title": "Clarence @ Bulbul 2026-04-23 (Vinyl only)",
+      "url": "https://soundcloud.com/clarence/clarence-bulbul-2026-04-23",
+      "minutes": 69,
+      "plays": 193,
+      "uploader": "Clarence",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Leniwave",
+     "ra_id": "189433",
+     "soundcloud": "https://soundcloud.com/djleniwave",
+     "sc_id": 1397687145,
+     "followers": 187,
+     "set": {
+      "id": 2248842659,
+      "title": "LeniWave – Live Festival Set",
+      "url": "https://soundcloud.com/djleniwave/leniwave-heaven-hill-dj",
+      "minutes": 32,
+      "plays": 161,
+      "uploader": "LeniWave",
+      "source": "profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2546354",
+   "day": "2026-10-17",
+   "title": "Electric Baile (Italo Disco - Euro Disco - Hi NRG) at Eschschloraque",
+   "start": "2026-10-17T21:00:00.000",
+   "end": "2026-10-18T04:00:00.000",
+   "venue": "Eschschloraque",
+   "url": "https://ra.co/events/2546354",
+   "interested": 9,
+   "genres": [
+    "Electro",
+    "Italo Disco"
+   ],
+   "image": "https://images.ra.co/c678bdb4ac4fab7b7e00fc101a4dfe9a032112ac.jpg",
+   "artistCount": 2,
+   "allArtists": [
+    "Robot Girl",
+    "Lancer (2)"
+   ],
+   "top": [
+    {
+     "name": "Robot Girl",
+     "ra_id": "136699",
+     "soundcloud": "https://soundcloud.com/mirjana-parovic",
+     "sc_id": 12588607,
+     "followers": 529,
+     "set": {
+      "id": 2085966213,
+      "title": "Black And White",
+      "url": "https://soundcloud.com/mirjana-parovic/black-n-white",
+      "minutes": 60,
+      "plays": 1154,
+      "uploader": "Robot Girl",
+      "source": "profile"
+     }
+    },
+    {
+     "name": "Lancer (2)",
+     "ra_id": "168882",
+     "soundcloud": "https://soundcloud.com/lancer_music",
+     "sc_id": 121524447,
+     "followers": 111,
+     "set": {
+      "id": 1972130223,
+      "title": "Lancer Winter Mix",
+      "url": "https://soundcloud.com/lancer_music/winter-mix",
+      "minutes": 46,
+      "plays": 134,
+      "uploader": "Lancer",
       "source": "profile"
      }
     }
@@ -10797,24 +10797,6 @@
    ]
   },
   {
-   "id": "2546533",
-   "day": "2026-10-17",
-   "title": "Nice Tries & Friends Vol. 6",
-   "start": "2026-10-17T21:00:00.000",
-   "end": "2026-10-18T04:00:00.000",
-   "venue": "Orangerie Neukölln",
-   "url": "https://ra.co/events/2546533",
-   "interested": 5,
-   "genres": [
-    "House",
-    "Deep House"
-   ],
-   "image": "https://images.ra.co/0a93b568c0440dc41683b1bd78896ef7ec2bd816.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
    "id": "2550697",
    "day": "2026-10-17",
    "title": "Hallo, Hallo",
@@ -10897,19 +10879,19 @@
    ]
   },
   {
-   "id": "2547260",
+   "id": "2546533",
    "day": "2026-10-17",
-   "title": "Techno Classics Party",
-   "start": "2026-10-17T22:00:00.000",
-   "end": "2026-10-18T05:00:00.000",
-   "venue": "Silver Event Location",
-   "url": "https://ra.co/events/2547260",
-   "interested": 4,
+   "title": "Nice Tries & Friends Vol. 6",
+   "start": "2026-10-17T21:00:00.000",
+   "end": "2026-10-18T04:00:00.000",
+   "venue": "Orangerie Neukölln",
+   "url": "https://ra.co/events/2546533",
+   "interested": 5,
    "genres": [
-    "Techno",
-    "Electro"
+    "House",
+    "Deep House"
    ],
-   "image": "https://images.ra.co/46f72072b43db3708eb980e1673800fdd56dd9a6.jpg",
+   "image": "https://images.ra.co/0a93b568c0440dc41683b1bd78896ef7ec2bd816.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -10987,16 +10969,19 @@
    ]
   },
   {
-   "id": "2546770",
+   "id": "2547260",
    "day": "2026-10-17",
-   "title": "'Dia de la rauxa', a gathering with live music in catalan",
-   "start": "2026-10-17T15:00:00.000",
-   "end": "2026-10-18T00:30:00.000",
-   "venue": "B.L.O-Ateliers",
-   "url": "https://ra.co/events/2546770",
-   "interested": 3,
-   "genres": [],
-   "image": "https://images.ra.co/f5ca2050d42eeb7354e1df982b45ed7e39c49219.png",
+   "title": "Techno Classics Party",
+   "start": "2026-10-17T22:00:00.000",
+   "end": "2026-10-18T05:00:00.000",
+   "venue": "Silver Event Location",
+   "url": "https://ra.co/events/2547260",
+   "interested": 4,
+   "genres": [
+    "Techno",
+    "Electro"
+   ],
+   "image": "https://images.ra.co/46f72072b43db3708eb980e1673800fdd56dd9a6.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -11063,34 +11048,16 @@
    ]
   },
   {
-   "id": "2492868",
+   "id": "2546770",
    "day": "2026-10-17",
-   "title": "Käptens Club Party - Disco pur",
-   "start": "2026-10-17T21:00:00.000",
-   "end": "2026-10-18T05:00:00.000",
-   "venue": "Hafenbar Berlin",
-   "url": "https://ra.co/events/2492868",
-   "interested": 2,
+   "title": "'Dia de la rauxa', a gathering with live music in catalan",
+   "start": "2026-10-17T15:00:00.000",
+   "end": "2026-10-18T00:30:00.000",
+   "venue": "B.L.O-Ateliers",
+   "url": "https://ra.co/events/2546770",
+   "interested": 3,
    "genres": [],
-   "image": "https://images.ra.co/5c9cab34f62339c5605aecbd7313012a02b48ad6.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
-   "id": "2531846",
-   "day": "2026-10-17",
-   "title": "Electro & Techno Sounds Saturday",
-   "start": "2026-10-17T22:00:00.000",
-   "end": "2026-10-18T06:00:00.000",
-   "venue": "Soda Club",
-   "url": "https://ra.co/events/2531846",
-   "interested": 2,
-   "genres": [
-    "Techno",
-    "Electro"
-   ],
-   "image": "https://images.ra.co/af9bd3a5805476e1b685acec20af27e0269b8ae1.jpg",
+   "image": "https://images.ra.co/f5ca2050d42eeb7354e1df982b45ed7e39c49219.png",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -11147,16 +11114,34 @@
    ]
   },
   {
-   "id": "2547258",
+   "id": "2492868",
    "day": "2026-10-17",
-   "title": "Zeus plays at migas",
-   "start": "2026-10-17T20:00:00.000",
-   "end": "2026-10-17T23:00:00.000",
-   "venue": "migas, a listening bar",
-   "url": "https://ra.co/events/2547258",
-   "interested": 1,
+   "title": "Käptens Club Party - Disco pur",
+   "start": "2026-10-17T21:00:00.000",
+   "end": "2026-10-18T05:00:00.000",
+   "venue": "Hafenbar Berlin",
+   "url": "https://ra.co/events/2492868",
+   "interested": 2,
    "genres": [],
-   "image": null,
+   "image": "https://images.ra.co/5c9cab34f62339c5605aecbd7313012a02b48ad6.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
+   "id": "2531846",
+   "day": "2026-10-17",
+   "title": "Electro & Techno Sounds Saturday",
+   "start": "2026-10-17T22:00:00.000",
+   "end": "2026-10-18T06:00:00.000",
+   "venue": "Soda Club",
+   "url": "https://ra.co/events/2531846",
+   "interested": 2,
+   "genres": [
+    "Techno",
+    "Electro"
+   ],
+   "image": "https://images.ra.co/af9bd3a5805476e1b685acec20af27e0269b8ae1.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
@@ -11321,18 +11306,15 @@
    ]
   },
   {
-   "id": "2545065",
+   "id": "2547258",
    "day": "2026-10-17",
-   "title": "Flowers Of Romance",
-   "start": "2026-10-17T22:00:00.000",
-   "end": "2026-10-18T06:00:00.000",
-   "venue": "Supamolly",
-   "url": "https://ra.co/events/2545065",
-   "interested": 0,
-   "genres": [
-    "Electro",
-    "New Wave"
-   ],
+   "title": "Zeus plays at migas",
+   "start": "2026-10-17T20:00:00.000",
+   "end": "2026-10-17T23:00:00.000",
+   "venue": "migas, a listening bar",
+   "url": "https://ra.co/events/2547258",
+   "interested": 1,
+   "genres": [],
    "image": null,
    "artistCount": 0,
    "allArtists": [],
@@ -11388,6 +11370,24 @@
     "Funk / Soul"
    ],
    "image": "https://images.ra.co/d28d78ef92ea1b8d1e36d2244faf4846fc557e0f.jpg",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
+   "id": "2545065",
+   "day": "2026-10-17",
+   "title": "Flowers Of Romance",
+   "start": "2026-10-17T22:00:00.000",
+   "end": "2026-10-18T06:00:00.000",
+   "venue": "Supamolly",
+   "url": "https://ra.co/events/2545065",
+   "interested": 0,
+   "genres": [
+    "Electro",
+    "New Wave"
+   ],
+   "image": null,
    "artistCount": 0,
    "allArtists": [],
    "top": []
