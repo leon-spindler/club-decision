@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:44:55Z",
+ "generated": "2026-12-28T14:10:25Z",
  "events": [
   {
    "id": "2552572",
@@ -11339,24 +11339,6 @@
    "top": []
   },
   {
-   "id": "2563681",
-   "day": "2026-10-17",
-   "title": "Sug's Vibes Vol. 01",
-   "start": "2026-10-17T20:00:00.000",
-   "end": "2026-10-18T02:00:00.000",
-   "venue": "Drinkhall Venue",
-   "url": "https://ra.co/events/2563681",
-   "interested": 0,
-   "genres": [
-    "Hip-Hop",
-    "Funk / Soul"
-   ],
-   "image": "https://images.ra.co/d28d78ef92ea1b8d1e36d2244faf4846fc557e0f.jpg",
-   "artistCount": 0,
-   "allArtists": [],
-   "top": []
-  },
-  {
    "id": "2560578",
    "day": "2026-10-17",
    "title": "2000er & 2010er Party",
@@ -11388,6 +11370,24 @@
     "Pop"
    ],
    "image": "https://images.ra.co/d15e06c3cdfa1825f52de92cbbefe4b46c2ac014.png",
+   "artistCount": 0,
+   "allArtists": [],
+   "top": []
+  },
+  {
+   "id": "2563681",
+   "day": "2026-10-17",
+   "title": "Sug's Vibes Vol. 01",
+   "start": "2026-10-17T20:00:00.000",
+   "end": "2026-10-18T02:00:00.000",
+   "venue": "Drinkhall Venue",
+   "url": "https://ra.co/events/2563681",
+   "interested": 0,
+   "genres": [
+    "Hip-Hop",
+    "Funk / Soul"
+   ],
+   "image": "https://images.ra.co/d28d78ef92ea1b8d1e36d2244faf4846fc557e0f.jpg",
    "artistCount": 0,
    "allArtists": [],
    "top": []
