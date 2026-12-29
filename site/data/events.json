@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:10:25Z",
+ "generated": "2026-12-29T13:28:53Z",
  "events": [
   {
    "id": "2552572",
@@ -7794,83 +7794,6 @@
       "plays": 45067,
       "uploader": "handmade",
       "source": "profile"
-     }
-    }
-   ]
-  },
-  {
-   "id": "2541924",
-   "day": "2026-10-17",
-   "title": "[8] x COORD: Acid Souljah, MYSPACEMARK, ASCHE, bod [包家巷], Freestyler & co [3 STAGES with GARDEN]",
-   "start": "2026-10-17T23:00:00.000",
-   "end": "2026-10-18T06:00:00.000",
-   "venue": "TBA - WARSCHAUER PLATZ 18 10245 BERLIN",
-   "url": "https://ra.co/events/2541924",
-   "interested": 173,
-   "genres": [
-    "Hip-Hop",
-    "Club"
-   ],
-   "image": "https://images.ra.co/374e6cbbef1c47163718152f9a01fced828c2847.png",
-   "artistCount": 9,
-   "allArtists": [
-    "Acid Souljah",
-    "bod [包家巷]",
-    "Sugar Barbie",
-    "Freestyler (2)",
-    "Anthracene",
-    "auto_timer",
-    "Locre",
-    "Laguna (3)",
-    "vangustura"
-   ],
-   "top": [
-    {
-     "name": "Acid Souljah",
-     "ra_id": "171188",
-     "soundcloud": "https://soundcloud.com/acidsouljah",
-     "sc_id": 458646894,
-     "followers": 22167,
-     "set": {
-      "id": 1382462311,
-      "title": "[2021] Acid Souljah - Thank You Acid Souljah 2",
-      "url": "https://soundcloud.com/user-51118604/2021-acid-souljah-thank-you-acid-souljah-2",
-      "minutes": 30,
-      "plays": 13,
-      "uploader": "Kaido",
-      "source": "search"
-     }
-    },
-    {
-     "name": "bod [包家巷]",
-     "ra_id": "111246",
-     "soundcloud": "https://soundcloud.com/baojiaxiang",
-     "sc_id": 44599908,
-     "followers": 9903,
-     "set": {
-      "id": 585239103,
-      "title": "ADBmix - Bod [包家巷] - Amateur Hour",
-      "url": "https://soundcloud.com/asiandopeboys/adbmix-bod-amateur-hour",
-      "minutes": 56,
-      "plays": 11611,
-      "uploader": "ASIANDOPEBOYS",
-      "source": "search"
-     }
-    },
-    {
-     "name": "Locre",
-     "ra_id": "153853",
-     "soundcloud": "https://soundcloud.com/locr3",
-     "sc_id": 291132864,
-     "followers": 701,
-     "set": {
-      "id": 1873982760,
-      "title": "ethereal mix 085: Locre",
-      "url": "https://soundcloud.com/etherealgroovesofficial/ethereal-mix-085-locre",
-      "minutes": 38,
-      "plays": 1418,
-      "uploader": "ethereal grooves",
-      "source": "search"
      }
     }
    ]
